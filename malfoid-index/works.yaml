@@ -1571,6 +1571,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=zcPiLWjID28", label: "Malfoid the Girl Who Yearned (Anime) - Ep03: The Letters and the Storm [v2]"}
       - {url: "https://www.youtube.com/watch?v=HcHgmfXiezg", label: "Malfoid the Girl who Yearned (Comic Video) - Ch04: The Way a Malfoy shops", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-08%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch04%EF%BC%9A%20The%20Way%20a%20Malfoy%20shops.mp4"]}
       - {url: "https://www.youtube.com/watch?v=RKN2Nr3i0vE", label: "Malfoid the Girl Who Yearned (Anime) - Ep04: The Way a Malfoy Shops"}
+      - {url: "https://www.youtube.com/watch?v=-RC9NNAkoxQ", label: "Malfoid the Girl Who Yearned (Anime) - Ep05: Harry's Morning"}
+      - {url: "https://www.youtube.com/watch?v=bZ1ZvF_dBQk", label: "Malfoid the Girl Who Yearned (Anime) - Ep06: Madam Malkin's"}
       - {url: "https://www.youtube.com/watch?v=eUU6TVFAnSM", label: "Malfoid the Girl who Yearned (Comic Video) - Ch05: Harry's Morning", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-08%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch05%EF%BC%9A%20Harry%27s%20Morning.mp4"]}
       - {url: "https://www.youtube.com/watch?v=MLW38iTg_FE", label: "Malfoid the Girl who Yearned (Comic Video) - Ch06: Madam Malkin's", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-08%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch06%EF%BC%9A%20Madam%20Malkin%27s.mp4"]}
       - {url: "https://www.youtube.com/watch?v=8rhaZo11ovY", label: "Malfoid the Girl who Yearned (Comic Video) - Ch07: Ollivander's", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-08%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch07%EF%BC%9A%20Ollivander%27s.mp4"]}
@@ -1578,6 +1580,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=W-xfo1TOJJg", label: "Malfoid the Girl who Yearned (Comic Video) - Ch13: The Sorting [v2]", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-10%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch13%EF%BC%9A%20The%20Sorting%20%5Bv2%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=pmOssailD3c", label: "Malfoid the Girl who Yearned (Comic Video) - Ch14: The Feast [v2]", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-10%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch14%EF%BC%9A%20The%20Feast%20%5Bv2%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=gg1rTjV8vCQ", label: "Malfoid the Girl who Yearned (Comic Video) - Ch15: The Common Rooms", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-10%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch15%EF%BC%9A%20The%20Common%20Rooms.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=g2zCyQZwlo8", label: "Malfoid the Girl who Yearned (Comic Video) - Ch27: Christmas"}
+      - {url: "https://www.youtube.com/watch?v=ZcV00T_hItE", label: "Malfoid the Girl who Yearned (Comic Video) - Ch28: The Mirror and the Manor"}
       - {url: "videos/autumn-2.mp4", label: "Autumn 2 (gallery video)"}
       - {url: "videos/black-friday-checkout-1.mp4", label: "Black friday checkout 1 (gallery video)"}
       - {url: "videos/black-friday-street-1.mp4", label: "Black friday street 1 (gallery video)"}
@@ -42048,6 +42052,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=ZoG7Xm_1zAg", label: "[Malfoid] Book 1- Chapter 7", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-16%20%5BMalfoid%5D%20Book%201-%20Chapter%207.mp4"]}
       - {url: "https://www.youtube.com/watch?v=hQNgKWy3WHU", label: "[Malfoid] Book 1- Chapter 9", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-29%20%5BMalfoid%5D%20Book%201-%20Chapter%209.mp4"]}
       - {url: "https://www.youtube.com/watch?v=JfQjpCvILTU", label: "[Malfoid] Book 1- Chapter 12"}
+      - {url: "https://www.youtube.com/watch?v=rSQSaDjvEFk", label: "[Malfoid] Book 1- Chapter 13"}
     tags: [video, youtube]
   - id: "creator-therestrictedshelf"
     thumb: "https://i.ytimg.com/vi/ott5Wi723_0/hqdefault.jpg"
@@ -47395,4 +47400,59 @@ works:
     language: "English"
     added: 2026-12-26
     summary: "Malfoid video on YouTube by Astor Street Media."
+    tags: ["video", "youtube"]
+  - id: "video-yt-65FuNfwnpeg"
+    title: "Dracilla Malfoy: Beyond the Spell Episode 3 #malfoid #malfoy #harrypotter #enemiestolovers #aifilm"
+    first_name: ""
+    kind: video
+    creator: "Astor Street Media"
+    url: "https://www.youtube.com/watch?v=65FuNfwnpeg"
+    embed: "https://www.youtube.com/watch?v=65FuNfwnpeg"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by Astor Street Media."
+    tags: ["video", "youtube"]
+  - id: "video-yt-iYt-3SLjEvw"
+    title: "Draconia Ep -  64"
+    first_name: ""
+    kind: video
+    creator: "Raw AI Legends"
+    url: "https://www.youtube.com/watch?v=iYt-3SLjEvw"
+    embed: "https://www.youtube.com/watch?v=iYt-3SLjEvw"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by Raw AI Legends."
+    tags: ["video", "youtube"]
+  - id: "video-yt-Xpzq2ShG7FQ"
+    title: "1 Hour of Real-Life Malfoid 🐍 Live-Action AI Female Draco Malfoy (Ep. 11)"
+    first_name: ""
+    kind: video
+    creator: "TOONER"
+    url: "https://www.youtube.com/watch?v=Xpzq2ShG7FQ"
+    embed: "https://www.youtube.com/watch?v=Xpzq2ShG7FQ"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by TOONER."
+    tags: ["video", "youtube"]
+  - id: "video-yt-m6VPTGREveA"
+    title: "Inevitability | Part 9🥀 Trailer"
+    first_name: ""
+    kind: video
+    creator: "Aurora Malfoy"
+    url: "https://www.youtube.com/watch?v=m6VPTGREveA"
+    embed: "https://www.youtube.com/watch?v=m6VPTGREveA"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by Aurora Malfoy."
+    tags: ["video", "youtube"]
+  - id: "video-yt-Z0U212YWSME"
+    title: "Draconia Malfoy x Harry Potter | All Sweet Scenes | Part 03"
+    first_name: ""
+    kind: video
+    creator: "Nova AI Storyverse"
+    url: "https://www.youtube.com/watch?v=Z0U212YWSME"
+    embed: "https://www.youtube.com/watch?v=Z0U212YWSME"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by Nova AI Storyverse."
     tags: ["video", "youtube"]

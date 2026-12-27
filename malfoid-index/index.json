@@ -1,8 +1,8 @@
 {
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
-  "latest_added": "2026-12-26",
-  "count": 4712,
+  "latest_added": "2026-12-27",
+  "count": 4717,
   "greylisted_count": 715,
   "works": [
     {
@@ -4130,6 +4130,16 @@
           "also": []
         },
         {
+          "url": "https://www.youtube.com/watch?v=-RC9NNAkoxQ",
+          "label": "Malfoid the Girl Who Yearned (Anime) - Ep05: Harry's Morning",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=bZ1ZvF_dBQk",
+          "label": "Malfoid the Girl Who Yearned (Anime) - Ep06: Madam Malkin's",
+          "also": []
+        },
+        {
           "url": "https://www.youtube.com/watch?v=eUU6TVFAnSM",
           "label": "Malfoid the Girl who Yearned (Comic Video) - Ch05: Harry's Morning",
           "also": [
@@ -4177,6 +4187,16 @@
           "also": [
             "https://malfoid.duckdns.org/video/Rhedak/2026-12-10%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch15%EF%BC%9A%20The%20Common%20Rooms.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=g2zCyQZwlo8",
+          "label": "Malfoid the Girl who Yearned (Comic Video) - Ch27: Christmas",
+          "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ZcV00T_hItE",
+          "label": "Malfoid the Girl who Yearned (Comic Video) - Ch28: The Mirror and the Manor",
+          "also": []
         }
       ],
       "items": [],
@@ -127516,6 +127536,11 @@
           "url": "https://www.youtube.com/watch?v=JfQjpCvILTU",
           "label": "[Malfoid] Book 1- Chapter 12",
           "also": []
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=rSQSaDjvEFk",
+          "label": "[Malfoid] Book 1- Chapter 13",
+          "also": []
         }
       ],
       "items": [],
@@ -139817,6 +139842,121 @@
       "language": "English",
       "added": "2026-12-26",
       "summary": "Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-65FuNfwnpeg",
+      "title": "Dracilla Malfoy: Beyond the Spell Episode 3 #malfoid #malfoy #harrypotter #enemiestolovers #aifilm",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Astor Street Media",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=65FuNfwnpeg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by Astor Street Media.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-iYt-3SLjEvw",
+      "title": "Draconia Ep -  64",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Raw AI Legends",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=iYt-3SLjEvw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by Raw AI Legends.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Xpzq2ShG7FQ",
+      "title": "1 Hour of Real-Life Malfoid 🐍 Live-Action AI Female Draco Malfoy (Ep. 11)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "TOONER",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Xpzq2ShG7FQ",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by TOONER.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-m6VPTGREveA",
+      "title": "Inevitability | Part 9🥀 Trailer",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Aurora Malfoy",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=m6VPTGREveA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by Aurora Malfoy.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-Z0U212YWSME",
+      "title": "Draconia Malfoy x Harry Potter | All Sweet Scenes | Part 03",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Nova AI Storyverse",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=Z0U212YWSME",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by Nova AI Storyverse.",
       "tags": [
         "video",
         "youtube"
