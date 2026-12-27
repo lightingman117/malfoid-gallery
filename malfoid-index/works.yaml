@@ -103,7 +103,7 @@ works:
       - {url: "https://rumble.com/embed/v7g8fd4/?pub=13iafn", label: "Harry Potter and Malfoid Anime OP", also: ["https://malfoid.duckdns.org/video/Galakushi%20(rhedak)/Harry%20Potter%20and%20Malfoid%20Opening%20%5B1V5tvPWkeYEaAp7-u45ndkW3inc8bq7UC%5D%20%5BGDrive%5D.mp4", "https://drive.google.com/file/d/1V5tvPWkeYEaAp7-u45ndkW3inc8bq7UC/view", "https://x.com/galakushi/status/2117542305062133777"]}
       - {url: "https://x.com/galakushi/status/2126043312666636430", label: "Episode 9: Malfoid & Harry's flying lesson", also: ["https://malfoid.duckdns.org/video/Galakushi/2026-11-26%20Episode%209%EF%BC%9A%20Malfoid%20%26%20Harry%27s%20flying%20lesson.mp4"]}
       - {url: "https://x.com/galakushi/status/2128934865940992368", label: "Episode 10: Malfoid & Harry's midnight duel", also: ["https://malfoid.duckdns.org/video/Galakushi/2026-12-04%20Episode%2010%EF%BC%9A%20Malfoid%20%26%20Harry%27s%20midnight%20duel.mp4"]}
-      - {url: "https://x.com/galakushi/status/2136175080795414943", label: "Episode 11"}
+      - {url: "https://x.com/galakushi/status/2136175080795414943", label: "Episode 11", also: ["https://malfoid.duckdns.org/video/Galakushi/2026-12-24%20Episode%2011.mp4"]}
     summary: "Galakushi makes Malfoid anime on YouTube: the Malfoid and Harry series, episodes 1 to 11 (Diagon Alley, the Hogwarts Express, the Sorting Ceremony and more), plus the Harry Potter and Malfoid Anime OP, and the Malfoid and Harry's wish series. Episodes 1 to 6 and 8 to 10 and the OP also link to their X posts; episode 7 is not on X. Also on X and Linktree."
     tags: [anime, series, episodes, video, youtube, x]
   - id: "article-zerohedge-malfoid-leftists"
@@ -1568,12 +1568,12 @@ works:
       - {url: "https://www.youtube.com/shorts/R02SWtCRxAM", label: "Malfoid meets Harry Potter for the first time at Madam Malkins (Short)", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-10-19%20Malfoid%20meets%20Harry%20Potter%20for%20the%20first%20time%20at%20Madam%20Malkins%20%28Short%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=z01OZLPkjuk", label: "Malfoid the Girl Who Yearned (Comic Video) - Prologue: The Boy and the Girl [v2]", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-07%20Malfoid%20the%20Girl%20Who%20Yearned%20%28Comic%20Video%29%20-%20Prologue%EF%BC%9A%20The%20Boy%20and%20the%20Girl%20%5Bv2%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=Ayq7HhBk3BY", label: "Malfoid the Girl who Yearned (Comic Video) - Ch01: The Quiet Years [v2]", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-07%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch01%EF%BC%9A%20The%20Quiet%20Years%20%5Bv2%5D.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=Usa3WhMwNr8", label: "Malfoid the Girl Who Yearned (Anime) - Ep02: The Letter and the Party [v2]"}
-      - {url: "https://www.youtube.com/watch?v=zcPiLWjID28", label: "Malfoid the Girl Who Yearned (Anime) - Ep03: The Letters and the Storm [v2]"}
+      - {url: "https://www.youtube.com/watch?v=Usa3WhMwNr8", label: "Malfoid the Girl Who Yearned (Anime) - Ep02: The Letter and the Party [v2]", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-25%20Malfoid%20the%20Girl%20Who%20Yearned%20%28Anime%29%20-%20Ep02%EF%BC%9A%20The%20Letter%20and%20the%20Party%20%5Bv2%5D.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=zcPiLWjID28", label: "Malfoid the Girl Who Yearned (Anime) - Ep03: The Letters and the Storm [v2]", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-25%20Malfoid%20the%20Girl%20Who%20Yearned%20%28Anime%29%20-%20Ep03%EF%BC%9A%20The%20Letters%20and%20the%20Storm%20%5Bv2%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=HcHgmfXiezg", label: "Malfoid the Girl who Yearned (Comic Video) - Ch04: The Way a Malfoy shops", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-08%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch04%EF%BC%9A%20The%20Way%20a%20Malfoy%20shops.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=RKN2Nr3i0vE", label: "Malfoid the Girl Who Yearned (Anime) - Ep04: The Way a Malfoy Shops"}
-      - {url: "https://www.youtube.com/watch?v=-RC9NNAkoxQ", label: "Malfoid the Girl Who Yearned (Anime) - Ep05: Harry's Morning"}
-      - {url: "https://www.youtube.com/watch?v=bZ1ZvF_dBQk", label: "Malfoid the Girl Who Yearned (Anime) - Ep06: Madam Malkin's"}
+      - {url: "https://www.youtube.com/watch?v=RKN2Nr3i0vE", label: "Malfoid the Girl Who Yearned (Anime) - Ep04: The Way a Malfoy Shops", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-25%20Malfoid%20the%20Girl%20Who%20Yearned%20%28Anime%29%20-%20Ep04%EF%BC%9A%20The%20Way%20a%20Malfoy%20Shops.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=-RC9NNAkoxQ", label: "Malfoid the Girl Who Yearned (Anime) - Ep05: Harry's Morning", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-26%20Malfoid%20the%20Girl%20Who%20Yearned%20%28Anime%29%20-%20Ep05%EF%BC%9A%20Harry%27s%20Morning.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=bZ1ZvF_dBQk", label: "Malfoid the Girl Who Yearned (Anime) - Ep06: Madam Malkin's", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-26%20Malfoid%20the%20Girl%20Who%20Yearned%20%28Anime%29%20-%20Ep06%EF%BC%9A%20Madam%20Malkin%27s.mp4"]}
       - {url: "https://www.youtube.com/watch?v=eUU6TVFAnSM", label: "Malfoid the Girl who Yearned (Comic Video) - Ch05: Harry's Morning", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-08%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch05%EF%BC%9A%20Harry%27s%20Morning.mp4"]}
       - {url: "https://www.youtube.com/watch?v=MLW38iTg_FE", label: "Malfoid the Girl who Yearned (Comic Video) - Ch06: Madam Malkin's", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-08%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch06%EF%BC%9A%20Madam%20Malkin%27s.mp4"]}
       - {url: "https://www.youtube.com/watch?v=8rhaZo11ovY", label: "Malfoid the Girl who Yearned (Comic Video) - Ch07: Ollivander's", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-08%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch07%EF%BC%9A%20Ollivander%27s.mp4"]}
@@ -1581,8 +1581,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=W-xfo1TOJJg", label: "Malfoid the Girl who Yearned (Comic Video) - Ch13: The Sorting [v2]", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-10%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch13%EF%BC%9A%20The%20Sorting%20%5Bv2%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=pmOssailD3c", label: "Malfoid the Girl who Yearned (Comic Video) - Ch14: The Feast [v2]", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-10%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch14%EF%BC%9A%20The%20Feast%20%5Bv2%5D.mp4"]}
       - {url: "https://www.youtube.com/watch?v=gg1rTjV8vCQ", label: "Malfoid the Girl who Yearned (Comic Video) - Ch15: The Common Rooms", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-10%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch15%EF%BC%9A%20The%20Common%20Rooms.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=g2zCyQZwlo8", label: "Malfoid the Girl who Yearned (Comic Video) - Ch27: Christmas"}
-      - {url: "https://www.youtube.com/watch?v=ZcV00T_hItE", label: "Malfoid the Girl who Yearned (Comic Video) - Ch28: The Mirror and the Manor"}
+      - {url: "https://www.youtube.com/watch?v=g2zCyQZwlo8", label: "Malfoid the Girl who Yearned (Comic Video) - Ch27: Christmas", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-26%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch27%EF%BC%9A%20Christmas.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=ZcV00T_hItE", label: "Malfoid the Girl who Yearned (Comic Video) - Ch28: The Mirror and the Manor", also: ["https://malfoid.duckdns.org/video/Rhedak/2026-12-26%20Malfoid%20the%20Girl%20who%20Yearned%20%28Comic%20Video%29%20-%20Ch28%EF%BC%9A%20The%20Mirror%20and%20the%20Manor.mp4"]}
       - {url: "videos/autumn-2.mp4", label: "Autumn 2 (gallery video)"}
       - {url: "videos/black-friday-checkout-1.mp4", label: "Black friday checkout 1 (gallery video)"}
       - {url: "videos/black-friday-street-1.mp4", label: "Black friday street 1 (gallery video)"}
@@ -1820,7 +1820,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=8J7QRUbwKx0", label: "That's My Boy", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-30%20That%27s%20My%20Boy.mp4"]}
       - {url: "https://www.youtube.com/watch?v=K5pBwk-KKdM", label: "Through the Door", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-30%20Through%20the%20Door.mp4"]}
       - {url: "https://www.youtube.com/watch?v=Do7Ilf4cdeU", label: "Keep Your Head Down", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-03%20Keep%20Your%20Head%20Down.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=9EUtX-NsHhw", label: "If He Smiles, Run"}
+      - {url: "https://www.youtube.com/watch?v=9EUtX-NsHhw", label: "If He Smiles, Run", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-26%20If%20He%20Smiles%2C%20Run.mp4"]}
       - {url: "https://www.youtube.com/watch?v=IiesERbi-Yw", label: "Let the Fire Choose", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-03%20Let%20the%20Fire%20Choose.mp4"]}
       - {url: "https://www.youtube.com/watch?v=9stS1FDmnew", label: "Home Ground", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-06%20Home%20Ground.mp4"]}
       - {url: "https://www.youtube.com/watch?v=ZC-WYvO2hd8", label: "Fourth Name", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-06%20Fourth%20Name.mp4"]}
@@ -2142,7 +2142,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=IQ9eFc9Lnls", label: "Chapter 17: Fire 🔥 (A Dracaena Malfoy Saga)", also: ["https://malfoid.duckdns.org/music/AlxAIProductions/2026-11-26%20Chapter%2017%EF%BC%9A%20Fire%20%F0%9F%94%A5%20%28A%20Dracaena%20Malfoy%20Saga%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=uGjtPxQ0XZ8", label: "Chapter 16: Pride & Plea (A Dracaena Malfoy Saga)", also: ["https://malfoid.duckdns.org/video/AlxAIProductions/2026-11-20%20Chapter%2016%EF%BC%9A%20Pride%20%26%20Plea%20%28A%20Dracaena%20Malfoy%20Saga%29.mp4"]}
       - {url: "https://www.youtube.com/watch?v=tvrElocnyRI", label: "Chapter 19: One Night (A Dracaena Malfoy Sage)", also: ["https://malfoid.duckdns.org/music/AlxAIProductions/2026-12-07%20Chapter%2019%EF%BC%9A%20One%20Night%20%28A%20Dracaena%20Malfoy%20Sage%29.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=-VKs_vhB77I", label: "Chapter 21: I Must Not (A Dracaena Malfoy Saga)"}
+      - {url: "https://www.youtube.com/watch?v=-VKs_vhB77I", label: "Chapter 21: I Must Not (A Dracaena Malfoy Saga)", also: ["https://malfoid.duckdns.org/video/AlxAIProductions/2026-12-19%20Chapter%2021%EF%BC%9A%20I%20Must%20Not%20%28A%20Dracaena%20Malfoy%20Saga%29.mp4"]}
     tags: [video, ai-generated, youtube]
   - id: "creator-schmede-ai"
     thumb: "https://i.ytimg.com/vi/cNyD-fQWU-Q/hqdefault.jpg"
@@ -4508,7 +4508,7 @@ works:
     tags: [art, ai-video, music-video, x]
     videos:
       - {url: "https://x.com/ImmortalSelchie/status/2116494698328252428", label: "Colin sells pictures of Harry and Draco", also: ["https://malfoid.duckdns.org/video/ImmortalSelchie/2026-10-31%20Colin%20sells%20pictures%20of%20Harry%20and%20Draco.mp4"]}
-      - {url: "https://x.com/ImmortalSelchie/status/2115515793308102933", label: "Pretty Girls Disappear (Malfoid, made with AI), music video"}
+      - {url: "https://x.com/ImmortalSelchie/status/2115515793308102933", label: "Pretty Girls Disappear (Malfoid, made with AI), music video", also: ["https://malfoid.duckdns.org/literature/Lady%20Selch%20%28%40ImmortalSelchie%29/2026-10-28%20Pretty%20Girls%20Disappear%20%28Malfoid%2C%20made%20with%20AI%29%2C%20music%20video.json"]}
       - {url: "https://x.com/ImmortalSelchie/status/2110873094378394057", label: "Yzma-inspired couple pictures, part 1"}
       - {url: "https://x.com/ImmortalSelchie/status/2110873210690719792", label: "Yzma-inspired couple pictures, part 2"}
       - {url: "https://x.com/ImmortalSelchie/status/2112595504051921294", label: "Apple art (Malfoid and Harry)"}
@@ -8912,7 +8912,7 @@ works:
     summary: "Malfoid comics, stories, videos and art by Steven Garone (@catholic_comedy) on X, from Oct 2 to Nov 23, 2026. Posts after Nov 23 are not included yet. The megathread post, which lists the early saga in story order, is first."
     tags: [creator, comic, video, x, malfoid]
     videos:
-      - {url: "https://x.com/catholic_comedy/status/2113804565585731681", label: "THE MALFOID MEGATHREAD"}
+      - {url: "https://x.com/catholic_comedy/status/2113804565585731681", label: "THE MALFOID MEGATHREAD", also: ["https://malfoid.duckdns.org/literature/CatholicComedy%20%28%40catholic_comedy%29/2026-10-24%20THE%20MALFOID%20MEGATHREAD.json"]}
       - url: "https://x.com/catholic_comedy/status/2107123784037650666"
         label: "Redemption Part 1: the chalice and the old priest"
       - url: "https://x.com/catholic_comedy/status/2107123788852998245"
@@ -9117,8 +9117,10 @@ works:
         also: ["https://malfoid.duckdns.org/literature/CatholicComedy%20%28%40catholic_comedy%29/2026-11-21%20Sanctuarium%2C%20Chapter%203.html"]
         label: "Sanctuarium, Chapter 3"
       - url: "https://x.com/catholic_comedy/status/2124538957652226092"
+        also: ["https://malfoid.duckdns.org/literature/CatholicComedy%20%28%40catholic_comedy%29/2026-11-22%20Sanctuarium%2C%20Chapter%204.html"]
         label: "Sanctuarium, Chapter 4"
       - url: "https://x.com/catholic_comedy/status/2124895330655252553"
+        also: ["https://malfoid.duckdns.org/literature/CatholicComedy%20%28%40catholic_comedy%29/2026-11-23%20Sanctuarium%2C%20Chapter%205.html"]
         label: "Sanctuarium, Chapter 5"
       - url: "https://x.com/catholic_comedy/status/2113885139537432791"
         also: ["https://malfoid.duckdns.org/video/catholic_comedy/2026-10-24%20Dracana%20animation%20test.mp4"]
@@ -9617,7 +9619,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=-wS4ZJb8924", label: "Ep 12 - Limited Edition - Magic! Mostly Out of Spite #Malfoid", also: ["https://malfoid.duckdns.org/video/The%20Malfoid%20Experience/2026-11-28%20Ep%2012%20-%20Limited%20Edition%20-%20Magic%21%20Mostly%20Out%20of%20Spite%20%23Malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=hWJA4KE13Ko", label: "Ep 11 - Keeping Score- Magic! Mostly out of Spite #Malfoid #Potterhead", also: ["https://malfoid.duckdns.org/video/The%20Malfoid%20Experience/2026-11-28%20Ep%2011%20-%20Keeping%20Score-%20Magic%21%20Mostly%20out%20of%20Spite%20%23Malfoid%20%23Potterhead.mp4"]}
       - {url: "https://www.youtube.com/watch?v=zCEekPs_gtQ", label: "Ep 10. The Priceless Painting- Magic! Mostly out of spite #Malfoid #Potterhead", also: ["https://malfoid.duckdns.org/video/The%20Malfoid%20Experience/2026-11-28%20Ep%2010.%20The%20Priceless%20Painting-%20Magic%21%20Mostly%20out%20of%20spite%20%23Malfoid%20%23Potterhead.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=4TJOOHSHJUI", label: "Ep 1- The Withdrawal Fee - Grudge and Ledger #Malfoid"}
+      - {url: "https://www.youtube.com/watch?v=4TJOOHSHJUI", label: "Ep 1- The Withdrawal Fee - Grudge and Ledger #Malfoid", also: ["https://malfoid.duckdns.org/video/The%20Malfoid%20Experience/2026-11-25%20Ep%201-%20The%20Withdrawal%20Fee%20-%20Grudge%20and%20Ledger%20%23Malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=Q9T3wpjB6mI", label: "Ep 9 - Very Smooth Potluck! - Magic! Mostly out of Spite. #Malfoid #Potterhead", also: ["https://malfoid.duckdns.org/music/The%20Malfoid%20Experience/2026-11-25%20Ep%209%20-%20Very%20Smooth%20Potluck%21%20-%20Magic%21%20Mostly%20out%20of%20Spite.%20%23Malfoid%20%23Potterhead.mp4"]}
       - {url: "https://www.youtube.com/watch?v=YjKsLm9jkU0", label: "Ep 8- Only After Dessert - Magic! Mostly Out of Spite #Malfoid", also: ["https://malfoid.duckdns.org/music/The%20Malfoid%20Experience/2026-11-25%20Ep%208-%20Only%20After%20Dessert%20-%20Magic%21%20Mostly%20Out%20of%20Spite%20%23Malfoid.mp4"]}
       - {url: "https://www.youtube.com/watch?v=AyB3u9PN-JA", label: "Ep 7 -Reserved for someone i like - Magic Mostly out of Spite. # Malfoid", also: ["https://malfoid.duckdns.org/music/The%20Malfoid%20Experience/2026-11-24%20Ep%207%20-Reserved%20for%20someone%20i%20like%20-%20Magic%20Mostly%20out%20of%20Spite.%20%23%20Malfoid.mp4"]}
@@ -36656,7 +36658,7 @@ works:
       - {url: "https://x.com/edu_andy24/status/2110952885219446896", label: "Malfoid video, 2026-10-16", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-10-16%20Malfoid%20video%2C%202026-10-16.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2123955244610551889", label: "Malfoid video, 2026-11-21", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-21%20Malfoid%20video%2C%202026-11-21.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2114801205507666021", label: "Malfoid video, 2026-10-26", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-10-26%20Malfoid%20video%2C%202026-10-26.mp4"]}
-      - {url: "https://x.com/edu_andy24/status/2120225016461631803", label: "Malfoid video, 2026-11-10"}
+      - {url: "https://x.com/edu_andy24/status/2120225016461631803", label: "Malfoid video, 2026-11-10", also: ["https://malfoid.duckdns.org/video/ANDY%20%28edu_andy24%29/2026-11-10%20Malfoid%20video%2C%202026-11-10.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2117051227490091295", label: "Malfoid video, 2026-11-02", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-02%20Malfoid%20video%2C%202026-11-02.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2112978055262060891", label: "Malfoid video, 2026-10-21", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-10-21%20Malfoid%20video%2C%202026-10-21.mp4"]}
       - {url: "https://x.com/edu_andy24/status/2124923910101590065", label: "Malfoid video, 2026-11-23", also: ["https://malfoid.duckdns.org/music/ANDY%20%28edu_andy24%29/2026-11-23%20Malfoid%20video%2C%202026-11-23.mp4"]}
@@ -41444,7 +41446,7 @@ works:
     summary: "Posts Malfoid videos on YouTube. The videos listed below are embedded."
     videos:
       - {url: "https://www.youtube.com/watch?v=5c9Ap1zov4I", label: "Draconia Malfoy | Episode 1: Philosopher's Stone | Part 1", also: ["https://malfoid.duckdns.org/video/andrew_denefit/2026-12-05%20Draconia%20Malfoy%20%EF%BD%9C%20Episode%201%EF%BC%9A%20Philosopher%27s%20Stone%20%EF%BD%9C%20Part%201.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=qS1z7y5d8jo", label: "Draconia Malfoy | Episode 1: Philosopher's Stone | Part 3"}
+      - {url: "https://www.youtube.com/watch?v=qS1z7y5d8jo", label: "Draconia Malfoy | Episode 1: Philosopher's Stone | Part 3", also: ["https://malfoid.duckdns.org/video/andrew_denefit/2026-12-19%20Draconia%20Malfoy%20%EF%BD%9C%20Episode%201%EF%BC%9A%20Philosopher%27s%20Stone%20%EF%BD%9C%20Part%203.mp4"]}
     tags: [video, youtube]
   - id: "creator-theforgott3n-chapter"
     thumb: "https://i.ytimg.com/vi/OeBV1u00Gk8/hqdefault.jpg"
@@ -42053,8 +42055,8 @@ works:
       - {url: "https://www.youtube.com/watch?v=ENWTebfFYio", label: "[Malfoid] Book 1- Chapter 6", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-12%20%5BMalfoid%5D%20Book%201-%20Chapter%206.mp4"]}
       - {url: "https://www.youtube.com/watch?v=ZoG7Xm_1zAg", label: "[Malfoid] Book 1- Chapter 7", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-16%20%5BMalfoid%5D%20Book%201-%20Chapter%207.mp4"]}
       - {url: "https://www.youtube.com/watch?v=hQNgKWy3WHU", label: "[Malfoid] Book 1- Chapter 9", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-11-29%20%5BMalfoid%5D%20Book%201-%20Chapter%209.mp4"]}
-      - {url: "https://www.youtube.com/watch?v=JfQjpCvILTU", label: "[Malfoid] Book 1- Chapter 12"}
-      - {url: "https://www.youtube.com/watch?v=rSQSaDjvEFk", label: "[Malfoid] Book 1- Chapter 13"}
+      - {url: "https://www.youtube.com/watch?v=JfQjpCvILTU", label: "[Malfoid] Book 1- Chapter 12", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-12-19%20%5BMalfoid%5D%20Book%201-%20Chapter%2012.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=rSQSaDjvEFk", label: "[Malfoid] Book 1- Chapter 13", also: ["https://malfoid.duckdns.org/stories/Nam%20Plume/2026-12-26%20%5BMalfoid%5D%20Book%201-%20Chapter%2013.mp4"]}
     tags: [video, youtube]
   - id: "creator-therestrictedshelf"
     thumb: "https://i.ytimg.com/vi/ott5Wi723_0/hqdefault.jpg"
