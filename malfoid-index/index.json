@@ -2,7 +2,7 @@
   "about": "All entries in the Malfoid Index (malfoid-index.com): fan works about Malfoid, Draco Malfoy genderbent, by other people. Generated from malfoid-index/works.yaml and greylist.yaml by scripts/export_index_json.py. Do not edit by hand.",
   "site": "https://malfoid-index.com/",
   "latest_added": "2026-12-27",
-  "count": 4717,
+  "count": 4724,
   "greylisted_count": 715,
   "works": [
     {
@@ -4920,6 +4920,11 @@
           "also": [
             "https://malfoid.duckdns.org/music/zandran2/2026-12-03%20Keep%20Your%20Head%20Down.mp4"
           ]
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9EUtX-NsHhw",
+          "label": "If He Smiles, Run",
+          "also": []
         },
         {
           "url": "https://www.youtube.com/watch?v=IiesERbi-Yw",
@@ -139957,6 +139962,167 @@
       "language": "English",
       "added": "2026-12-27",
       "summary": "Malfoid video on YouTube by Nova AI Storyverse.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-krJBlLCD0v0",
+      "title": "Malfoid Family Christmas Special | Lily and the Christmas Lantern 🎄",
+      "kinds": [
+        "video"
+      ],
+      "creator": "The AI Gen Lab",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=krJBlLCD0v0",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by The AI Gen Lab.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-URpEw6UebOg",
+      "title": "Draconia Malfoy and Harry - Part 21: \"The Dance Practice\"",
+      "kinds": [
+        "video"
+      ],
+      "creator": "MadMax",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=URpEw6UebOg",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by MadMax.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-FRCqCu-MSIw",
+      "title": "Malfoid - Part 6: \"Do Not Let Them See You Like This\"",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Butter AI",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=FRCqCu-MSIw",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by Butter AI.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-vUFxHfgmc-E",
+      "title": "Draconia Malfoy - S2 - EP1 - Malfoy Manor",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Dangley Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=vUFxHfgmc-E",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by Dangley Films.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-u1y6HlJUlGc",
+      "title": "Malfoid & Pottah 💚 | HAGRID'S DARK SECRET?! - Episode 37",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Shishir",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=u1y6HlJUlGc",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by Shishir.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt--Q_j7Ku7LHA",
+      "title": "Malfoidmas!!! (Portrait)",
+      "kinds": [
+        "video"
+      ],
+      "creator": "SHALL",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=-Q_j7Ku7LHA",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by SHALL.",
+      "tags": [
+        "video",
+        "youtube"
+      ],
+      "length": "unknown",
+      "format": "other",
+      "videos": [],
+      "items": [],
+      "greylisted": false
+    },
+    {
+      "id": "video-yt-VdvpUo-TtrI",
+      "title": "“Can We Just Be Here Forever?” 🥹 | Harry Potter & Draconia",
+      "kinds": [
+        "video"
+      ],
+      "creator": "Malfoid Films",
+      "first_name": "",
+      "url": "https://www.youtube.com/watch?v=VdvpUo-TtrI",
+      "also": [],
+      "language": "English",
+      "added": "2026-12-27",
+      "summary": "Malfoid video on YouTube by Malfoid Films.",
       "tags": [
         "video",
         "youtube"

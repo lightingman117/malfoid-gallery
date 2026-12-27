@@ -1819,6 +1819,7 @@ works:
       - {url: "https://www.youtube.com/watch?v=8J7QRUbwKx0", label: "That's My Boy", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-30%20That%27s%20My%20Boy.mp4"]}
       - {url: "https://www.youtube.com/watch?v=K5pBwk-KKdM", label: "Through the Door", also: ["https://malfoid.duckdns.org/music/zandran2/2026-11-30%20Through%20the%20Door.mp4"]}
       - {url: "https://www.youtube.com/watch?v=Do7Ilf4cdeU", label: "Keep Your Head Down", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-03%20Keep%20Your%20Head%20Down.mp4"]}
+      - {url: "https://www.youtube.com/watch?v=9EUtX-NsHhw", label: "If He Smiles, Run"}
       - {url: "https://www.youtube.com/watch?v=IiesERbi-Yw", label: "Let the Fire Choose", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-03%20Let%20the%20Fire%20Choose.mp4"]}
       - {url: "https://www.youtube.com/watch?v=9stS1FDmnew", label: "Home Ground", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-06%20Home%20Ground.mp4"]}
       - {url: "https://www.youtube.com/watch?v=ZC-WYvO2hd8", label: "Fourth Name", also: ["https://malfoid.duckdns.org/music/zandran2/2026-12-06%20Fourth%20Name.mp4"]}
@@ -47455,4 +47456,81 @@ works:
     language: "English"
     added: 2026-12-27
     summary: "Malfoid video on YouTube by Nova AI Storyverse."
+    tags: ["video", "youtube"]
+  - id: "video-yt-krJBlLCD0v0"
+    title: "Malfoid Family Christmas Special | Lily and the Christmas Lantern 🎄"
+    first_name: ""
+    kind: video
+    creator: "The AI Gen Lab"
+    url: "https://www.youtube.com/watch?v=krJBlLCD0v0"
+    embed: "https://www.youtube.com/watch?v=krJBlLCD0v0"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by The AI Gen Lab."
+    tags: ["video", "youtube"]
+  - id: "video-yt-URpEw6UebOg"
+    title: "Draconia Malfoy and Harry - Part 21: \"The Dance Practice\""
+    first_name: ""
+    kind: video
+    creator: "MadMax"
+    url: "https://www.youtube.com/watch?v=URpEw6UebOg"
+    embed: "https://www.youtube.com/watch?v=URpEw6UebOg"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by MadMax."
+    tags: ["video", "youtube"]
+  - id: "video-yt-FRCqCu-MSIw"
+    title: "Malfoid - Part 6: \"Do Not Let Them See You Like This\""
+    first_name: ""
+    kind: video
+    creator: "Butter AI"
+    url: "https://www.youtube.com/watch?v=FRCqCu-MSIw"
+    embed: "https://www.youtube.com/watch?v=FRCqCu-MSIw"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by Butter AI."
+    tags: ["video", "youtube"]
+  - id: "video-yt-vUFxHfgmc-E"
+    title: "Draconia Malfoy - S2 - EP1 - Malfoy Manor"
+    first_name: ""
+    kind: video
+    creator: "Dangley Films"
+    url: "https://www.youtube.com/watch?v=vUFxHfgmc-E"
+    embed: "https://www.youtube.com/watch?v=vUFxHfgmc-E"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by Dangley Films."
+    tags: ["video", "youtube"]
+  - id: "video-yt-u1y6HlJUlGc"
+    title: "Malfoid & Pottah 💚 | HAGRID'S DARK SECRET?! - Episode 37"
+    first_name: ""
+    kind: video
+    creator: "Shishir"
+    url: "https://www.youtube.com/watch?v=u1y6HlJUlGc"
+    embed: "https://www.youtube.com/watch?v=u1y6HlJUlGc"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by Shishir."
+    tags: ["video", "youtube"]
+  - id: "video-yt--Q_j7Ku7LHA"
+    title: "Malfoidmas!!! (Portrait)"
+    first_name: ""
+    kind: video
+    creator: "SHALL"
+    url: "https://www.youtube.com/watch?v=-Q_j7Ku7LHA"
+    embed: "https://www.youtube.com/watch?v=-Q_j7Ku7LHA"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by SHALL."
+    tags: ["video", "youtube"]
+  - id: "video-yt-VdvpUo-TtrI"
+    title: "“Can We Just Be Here Forever?” 🥹 | Harry Potter & Draconia"
+    first_name: ""
+    kind: video
+    creator: "Malfoid Films"
+    url: "https://www.youtube.com/watch?v=VdvpUo-TtrI"
+    embed: "https://www.youtube.com/watch?v=VdvpUo-TtrI"
+    language: "English"
+    added: 2026-12-27
+    summary: "Malfoid video on YouTube by Malfoid Films."
     tags: ["video", "youtube"]
